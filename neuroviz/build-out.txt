@@ -1,0 +1,32 @@
+﻿
+> neuroviz@0.1.0 build
+> next build
+
+  Γû▓ Next.js 14.2.35
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/8) ...
+   Generating static pages (2/8) 
+   Generating static pages (4/8) 
+   Generating static pages (6/8) 
+ Γ£ô Generating static pages (8/8)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+Γöî Γùï /                                    176 B          96.3 kB
+Γö£ Γùï /_not-found                          873 B          88.3 kB
+Γö£ Γùï /brainmap                            3.77 kB         101 kB
+Γö£ Γùï /explorer                            128 kB          226 kB
+Γöö Γùï /ml-dashboard                        29.7 kB         130 kB
++ First Load JS shared by all            87.5 kB
+  Γö£ chunks/117-118d1285bbe07708.js       31.7 kB
+  Γö£ chunks/fd9d1056-308992e1240217e3.js  53.6 kB
+  Γöö other shared chunks (total)          2.09 kB
+
+
+Γùï  (Static)  prerendered as static content
+
